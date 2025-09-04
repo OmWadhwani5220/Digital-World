@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -93,4 +94,101 @@
         </p>
     </footer>  
 </body>
+=======
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/contact.css">
+    <title>Contact Us</title>
+    <script type="text/javascript">
+        function display()
+        {
+            var x=(document.f1.n1);
+	   var y=(document.f1.e1);
+	  var z=(document.f1.s1);
+	var v=(document.f1.m1);
+    if(x!=""&&y!=""&&z!=""&&v!=""){
+        alert ('Thank you');
+    }
+    else{
+        alert ('PLEASE ENTER ALL VALUES');
+    }
+}
+    </script>
+</head>
+<body>
+    <nav class="navbar background">
+        <ul class="nav-list">
+            <div class="logo">
+                <img src="img/img.jpeg" alt="logo">
+            </div>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+           <li><a href="contact12.html">Contact Us</a></li>
+        </ul>
+
+    </nav>
+
+
+    <section class="contactUs">
+        <div class="email">
+            <center>
+                <img src="img/iconEmail.jpg" alt="Email Icon">
+                <p class="big-text">EMAIL US</p>
+                <p class="small-text">You can email us at <br>yourscent@gmail.com</p>
+            </center>
+        </div>
+
+        <div class="phoneNo">
+            <center>
+                <img src="img/iconPhone.jpg" alt="Phone Icon">
+                <p class="big-text">CALL US</p>
+                <p class="small-text">000 XXXX XXXX <br>Monday-Sunday (9am-9pm)</p>    
+            </center>
+        </div>
+
+        <div class="insta">
+            <center>
+                <img src="img/insta.jpg" alt="Phone Icon">
+                <p class="big-text">FOLLOW US</p>
+                <p class="small-text">You can follow on our Instagram <br>your_scent</p>    
+            </center>
+        </div>
+    </section>
+
+    <a name="contact">
+        <section class="contact bg-img-form">
+           <center> <h2 class="text-center">Send us a Message</h2><br></center>
+            <div class=" form">
+                <form name="f1">  
+                    Name:<br>
+                    <input type="text" name="n1" id="cname"><br><br>
+                    
+                    Email:<br>
+                    <input type="email" name="e1" id="cmail"><br><br>
+                    
+                    Subject:<br>
+                    <input type="text" name="s1" id="csubject"><br><br>
+                    
+                    Message:<br>
+                    <textarea name="m1" id="cmessage" cols="45" rows="10"></textarea>
+                    <br>
+                    <input type="submit"value="submit" onclick="display()">              
+                </form>
+            </div>
+        
+
+        </section>
+    </a> 
+    
+    <footer class="text-footer background">
+        <p>
+            Copyright &copy; 2027 www.YourScent.com - All rights reserved || Developed by Om Wadhwani AND Varun Rohra
+        </p>
+    </footer>  
+</body>
+>>>>>>> 14f65d86569028da9762e4ae669307207ca93e7c
 </html>
